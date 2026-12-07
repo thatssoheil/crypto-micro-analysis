@@ -1,69 +1,69 @@
 {
   "btcusd_daily": {
     "source": "Bitstamp v2 ohlc",
-    "rows": 5589,
+    "rows": 5590,
     "first": "2011-08-18 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "ethusd_daily": {
     "source": "Bitstamp v2 ohlc",
-    "rows": 3399,
+    "rows": 3400,
     "first": "2017-08-16 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "zecusd_yahoo": {
     "source": "Yahoo v8 chart ZEC-USD",
-    "rows": 3314,
+    "rows": 3315,
     "first": "2017-11-09 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "suiusd_yahoo": {
     "source": "Yahoo v8 chart SUI20947-USD",
-    "rows": 1312,
+    "rows": 1313,
     "first": "2023-05-04 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "taousd_yahoo": {
     "source": "Yahoo v8 chart TAO22974-USD",
-    "rows": 1371,
+    "rows": 1372,
     "first": "2023-03-06 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "hbarusd_yahoo": {
     "source": "Yahoo v8 chart HBAR-USD",
-    "rows": 2636,
+    "rows": 2637,
     "first": "2019-09-18 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "zecusd_bitstamp_live": {
     "source": "Bitstamp v2 ohlc",
-    "rows": 262,
+    "rows": 263,
     "first": "2026-03-19 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "suiusd_bitstamp_live": {
     "source": "Bitstamp v2 ohlc",
-    "rows": 1311,
+    "rows": 1312,
     "first": "2023-05-05 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "taousd_bitstamp_live": {
     "source": "Bitstamp v2 ohlc",
-    "rows": 319,
+    "rows": 320,
     "first": "2026-01-21 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "hbarusd_bitstamp_live": {
     "source": "Bitstamp v2 ohlc",
-    "rows": 1886,
+    "rows": 1887,
     "first": "2021-10-07 00:00:00",
-    "last": "2026-12-05 00:00:00"
+    "last": "2026-12-06 00:00:00"
   },
   "fear_greed": {
     "source": "alternative.me fng",
-    "rows": 3227,
+    "rows": 3228,
     "first": "2018-02-01",
-    "last": "2026-12-06"
+    "last": "2026-12-07"
   },
-  "_generated": "2026-12-06 20:46:13 UTC"
+  "_generated": "2026-12-07 20:46:14 UTC"
 }
